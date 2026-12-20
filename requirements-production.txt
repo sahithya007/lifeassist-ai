@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+celery
+redis
+langchain
+faiss-cpu
+pytesseract
+openai-whisper
+psycopg2-binary
